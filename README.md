@@ -1,83 +1,106 @@
-<h2 align="left">Hola mi Nombre es Arley y soy un programador</h2>
+<!-- ═════════ MANGA PURPLE · EDITORIAL BRUTALISM · CYBERPUNK ═════════ -->
 
-###
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="ARLEY — Software Developer · Issue Nº01" />
+</p>
 
-<img align="right" height="150" src="https://www.gifsanimados.org/data/media/942/anime-imagen-animada-0141.gif"  />
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-EN%20SERIALIZACIÓN-7B2FF7?style=for-the-badge&labelColor=0B0016" alt="status" />
+  <img src="https://img.shields.io/badge/SYS-ONLINE-00F0FF?style=for-the-badge&labelColor=0B0016" alt="system online" />
+  <img src="https://komarev.com/ghpvc/?username=arleyS3&label=LECTORES&color=FF2BD6&style=for-the-badge" alt="profile views" />
+</p>
 
-###
+<!-- ─────────────── CHAPTER 01 ─────────────── -->
+<img src="./assets/ch01.svg" width="100%" alt="Chapter 01 — Who is Arley" />
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/electron/electron-original.svg" height="30" alt="electron logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="30" alt="intellij logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="30" alt="kotlin logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" height="30" alt="latex logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="30" alt="microsoftsqlserver logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="30" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="30" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="30" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vim/vim-original.svg" height="30" alt="vim logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="30" alt="angularjs logo"  />
-</div>
+<table>
+  <tr>
+    <td width="42%" align="center" valign="top">
+      <img src="./assets/hud.svg" width="100%" alt="Character sheet" />
+    </td>
+    <td width="58%" valign="top">
 
-###
+> ### 「 Hola, soy **Arley** 」
+>
+> Programador full-stack. Construyo **interfaces web** con React / Angular y **backends** con Java, Spring y Node.
+> Me gusta que el código se lea como una buena viñeta: claro, directo y con impacto.
 
-<div align="center">
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Outlook&logo=microsoft-outlook&label=&color=0078D4&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="microsoft-outlook logo"  />
-</div>
+```txt
+▌ROL ........ Software Developer
+▌FOCO ....... Web · APIs · Bases de datos
+▌AHORA ...... Monitoreo de operaciones (Python)
+▌ESTUDIO .... UTP
+▌MODO ....... café ☕ + lo-fi 🎧 + vim
+```
 
-###
+</td>
+  </tr>
+</table>
 
-### Spotify Playing 🎧
+<!-- ─────────────── CHAPTER 02 ─────────────── -->
+<img src="./assets/ch02.svg" width="100%" alt="Chapter 02 — Arsenal / Stack" />
 
-[![Spotify](https://novatorem.bgstatic.vercel.app/api/spotify)](https://open.spotify.com/user/11153360645)
+<table>
+  <tr>
+    <td width="18%"><b><code>FRONT</code></b></td>
+    <td><img src="https://skillicons.dev/icons?i=js,ts,react,angular,html,css,tailwind&theme=dark" alt="frontend stack" /></td>
+  </tr>
+  <tr>
+    <td><b><code>BACK</code></b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,java,spring,kotlin,cs,python,go&theme=dark" alt="backend stack" /></td>
+  </tr>
+  <tr>
+    <td><b><code>DATA</code></b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="databases" /> <sub>+ SQL Server</sub></td>
+  </tr>
+  <tr>
+    <td><b><code>OPS · TOOLS</code></b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,electron,git,github,linux,vim,vscode,idea,latex&theme=dark" alt="tools" /></td>
+  </tr>
+</table>
 
----
+<!-- ─────────────── CHAPTER 03 ─────────────── -->
+<img src="./assets/ch03.svg" width="100%" alt="Chapter 03 — Selected works" />
 
-<br clear="both">
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/arleyS3/latam_airlines"><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=arleyS3&repo=latam_airlines&bg_color=0B0016&title_color=00F0FF&text_color=F5F0E8&icon_color=FF2BD6&border_color=7B2FF7&border_radius=0&description_lines_count=2" alt="latam_airlines" /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/arleyS3/Facturacion-web"><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=arleyS3&repo=Facturacion-web&bg_color=0B0016&title_color=FF2BD6&text_color=F5F0E8&icon_color=00F0FF&border_color=7B2FF7&border_radius=0&description_lines_count=2" alt="Facturacion-web" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/arleyS3/innova-fitness-gym"><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=arleyS3&repo=innova-fitness-gym&bg_color=0B0016&title_color=FF2BD6&text_color=F5F0E8&icon_color=00F0FF&border_color=7B2FF7&border_radius=0&description_lines_count=2" alt="innova-fitness-gym" /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/arleyS3/phanes-dna"><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=arleyS3&repo=phanes-dna&bg_color=0B0016&title_color=00F0FF&text_color=F5F0E8&icon_color=FF2BD6&border_color=7B2FF7&border_radius=0&description_lines_count=2" alt="phanes-dna" /></a></td>
+  </tr>
+</table>
 
-<img src="https://raw.githubusercontent.com/TanZng/TanZng/master/assets/bonefire.gif" width="200"/>
+<!-- ─────────────── CHAPTER 04 ─────────────── -->
+<img src="./assets/ch04.svg" width="100%" alt="Chapter 04 — Power level" />
 
-###
+<table>
+  <tr>
+    <td width="58%" valign="top"><img width="100%" src="https://github-readme-stats.vercel.app/api/?username=arleyS3&show_icons=true&include_all_commits=true&count_private=true&bg_color=0B0016&title_color=00F0FF&text_color=F5F0E8&icon_color=FF2BD6&ring_color=FF2BD6&border_color=7B2FF7&border_radius=0&custom_title=ARLEY%20%2F%2F%20STATS" alt="GitHub stats" /></td>
+    <td width="42%" valign="top"><img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arleyS3&layout=compact&langs_count=8&bg_color=0B0016&title_color=FF2BD6&text_color=F5F0E8&border_color=7B2FF7&border_radius=0&custom_title=LANG%20%2F%2F%20MIX" alt="Top languages" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img width="100%" src="https://streak-stats.demolab.com?user=arleyS3&background=0B0016&border=7B2FF7&stroke=7B2FF7&ring=FF2BD6&fire=00F0FF&currStreakNum=F5F0E8&sideNums=F5F0E8&currStreakLabel=00F0FF&sideLabels=C4A1FF&dates=C4A1FF&border_radius=0" alt="GitHub streak" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img width="100%" src="https://ghchart.rshah.org/7B2FF7/arleyS3" alt="contribution chart" />
+      <br /><sub><b>CONTRIBUTION ARC</b> — un commit por viñeta</sub>
+    </td>
+  </tr>
+</table>
+
+<!-- ─────────────── CHAPTER 05 ─────────────── -->
+<img src="./assets/ch05.svg" width="100%" alt="Chapter 05 — Signal / Contact" />
+
+<p align="center">
+  <a href="mailto:u23238849@utp.edu.pe"><img src="https://img.shields.io/badge/EMAIL-ENVIAR%20SEÑAL-FF2BD6?style=for-the-badge&logo=gmail&logoColor=F5F0E8&labelColor=0B0016" alt="Email" /></a>
+  <a href="https://github.com/arleyS3?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-REPOSITORIOS-7B2FF7?style=for-the-badge&logo=github&logoColor=F5F0E8&labelColor=0B0016" alt="GitHub repositories" /></a>
+  <a href="https://open.spotify.com/user/11153360645"><img src="https://img.shields.io/badge/SPOTIFY-BANDA%20SONORA-00F0FF?style=for-the-badge&logo=spotify&logoColor=00F0FF&labelColor=0B0016" alt="Spotify" /></a>
+</p>
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="To be continued" />
+</p>

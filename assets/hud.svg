@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="380" viewBox="0 0 400 380" role="img" aria-label="Character sheet: Arley">
+  <defs>
+    <pattern id="s" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity=".35"/></pattern>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#7B2FF7" stroke-width=".6" opacity=".35"/></pattern>
+    <filter id="g" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>.display{font-family:'Arial Black','Helvetica Neue',Impact,sans-serif;font-weight:900}.mono{font-family:'JetBrains Mono','Courier New',monospace;font-weight:700}.jp{font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic','MS Gothic',sans-serif;font-weight:900}</style>
+  </defs>
+  <rect x="12" y="12" width="384" height="364" fill="#FF2BD6"/>
+  <rect x="4" y="4" width="384" height="364" fill="#0B0016" stroke="#12001F" stroke-width="4"/>
+  <rect x="4" y="4" width="384" height="364" fill="url(#grid)"/>
+  <rect x="4" y="4" width="384" height="40" fill="#7B2FF7" stroke="#12001F" stroke-width="4"/>
+  <text x="22" y="31" class="display" font-size="18" fill="#F5F0E8">CHARACTER SHEET</text>
+  <text x="372" y="31" class="jp" font-size="16" fill="#12001F" text-anchor="end">キャラ設定</text>
+  <text x="28" y="80" class="mono" font-size="12" fill="#C4A1FF" letter-spacing="2">NAME</text>
+  <text x="28" y="104" class="display" font-size="24" fill="#00F0FF" filter="url(#g)">ARLEY</text>
+  <text x="210" y="80" class="mono" font-size="12" fill="#C4A1FF" letter-spacing="2">CLASS</text>
+  <text x="210" y="104" class="display" font-size="18" fill="#FF2BD6" filter="url(#g)">FULL-STACK</text>
+  <line x1="28" y1="120" x2="372" y2="120" stroke="#7B2FF7" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="28" y="150" class="mono" font-size="12" fill="#F5F0E8" letter-spacing="2">FRONTEND</text>
+  <text x="372" y="150" class="mono" font-size="12" fill="#00F0FF" text-anchor="end">86%</text>
+  <rect x="28" y="158" width="344" height="12" fill="#1C0638" stroke="#7B2FF7" stroke-width="1.5"/>
+  <rect x="28" y="158" width="296" height="12" fill="#00F0FF" filter="url(#g)"><animate attributeName="width" from="0" to="296" dur="1.4s" fill="freeze"/></rect>
+  <text x="28" y="190" class="mono" font-size="12" fill="#F5F0E8" letter-spacing="2">BACKEND</text>
+  <text x="372" y="190" class="mono" font-size="12" fill="#FF2BD6" text-anchor="end">80%</text>
+  <rect x="28" y="198" width="344" height="12" fill="#1C0638" stroke="#7B2FF7" stroke-width="1.5"/>
+  <rect x="28" y="198" width="275" height="12" fill="#FF2BD6" filter="url(#g)"><animate attributeName="width" from="0" to="275" dur="1.4s" fill="freeze"/></rect>
+  <text x="28" y="230" class="mono" font-size="12" fill="#F5F0E8" letter-spacing="2">DATABASES</text>
+  <text x="372" y="230" class="mono" font-size="12" fill="#C4A1FF" text-anchor="end">72%</text>
+  <rect x="28" y="238" width="344" height="12" fill="#1C0638" stroke="#7B2FF7" stroke-width="1.5"/>
+  <rect x="28" y="238" width="248" height="12" fill="#C4A1FF" filter="url(#g)"><animate attributeName="width" from="0" to="248" dur="1.4s" fill="freeze"/></rect>
+  <text x="28" y="270" class="mono" font-size="12" fill="#F5F0E8" letter-spacing="2">DEVOPS</text>
+  <text x="372" y="270" class="mono" font-size="12" fill="#00F0FF" text-anchor="end">58%</text>
+  <rect x="28" y="278" width="344" height="12" fill="#1C0638" stroke="#7B2FF7" stroke-width="1.5"/>
+  <rect x="28" y="278" width="200" height="12" fill="#00F0FF" filter="url(#g)"><animate attributeName="width" from="0" to="200" dur="1.4s" fill="freeze"/></rect>
+  <text x="28" y="310" class="mono" font-size="12" fill="#F5F0E8" letter-spacing="2">CAFFEINE</text>
+  <text x="372" y="310" class="mono" font-size="12" fill="#FF2BD6" text-anchor="end">99%</text>
+  <rect x="28" y="318" width="344" height="12" fill="#1C0638" stroke="#7B2FF7" stroke-width="1.5"/>
+  <rect x="28" y="318" width="341" height="12" fill="#FF2BD6" filter="url(#g)"><animate attributeName="width" from="0" to="341" dur="1.4s" fill="freeze"/></rect>
+  
+  <rect x="4" y="4" width="384" height="364" fill="url(#s)"/>
+</svg>
